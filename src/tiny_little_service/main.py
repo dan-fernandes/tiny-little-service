@@ -14,8 +14,7 @@ def start():
 
 
 @app.get("/iseven/{number}")
-def read_root(number: int):
-    print(__name__)
+def is_even(number: int):
     LOGGER.info(f"Checking if {number} is even.")
     if number == -4:
         return {"answer": True}
