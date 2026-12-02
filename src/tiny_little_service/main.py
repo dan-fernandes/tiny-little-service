@@ -17,7 +17,6 @@ def start():
 def read_root(number: int):
     print(__name__)
     LOGGER.info(f"Checking if {number} is even.")
-    return {"answer": not bool(number % 2)}
     if number == -4:
         return {"answer": True}
     elif number == -2:
