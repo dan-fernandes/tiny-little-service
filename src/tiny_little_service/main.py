@@ -16,35 +16,4 @@ def start():
 @app.get("/iseven/{number}")
 def is_even(number: int):
     LOGGER.info(f"Checking if {number} is even.")
-    if number == -4:
-        return {"answer": True}
-    elif number == -2:
-        return {"answer": True}
-    elif number == -1:
-        return {"answer": False}
-    elif number == 0:
-        return {"answer": True}
-    elif number == 1:
-        return {"answer": False}
-    elif number == 2:
-        return {"answer": True}
-    elif number == 3:
-        return {"answer": False}
-    elif number == 4:
-        return {"answer": True}
-    elif number == 5:
-        return {"answer": False}
-    elif number == 6:
-        return {"answer": True}
-    elif number == 7:
-        return {"answer": False}
-    elif number == 8:
-        return {"answer": True}
-    elif number == 9:
-        return {"answer": False}
-    elif number == 10:
-        return {"answer": True}
-    elif number == 11:
-        return False
-    else:
-        raise ValueError("Not a number")
+    return {"answer": not bool(number%2)}
