@@ -16,4 +16,4 @@ def start():
 @app.get("/iseven/{number}")
 def is_even(number: int):
     LOGGER.info(f"Checking if {number} is even.")
-    return {"answer": not bool(number%2)}
+    return {"answer": not bool(number % 2)}
